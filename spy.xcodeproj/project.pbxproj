@@ -8,21 +8,27 @@
 
 /* Begin PBXBuildFile section */
 		4963F60C2ECC411B000AD121 /* spyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4963F60B2ECC411B000AD121 /* spyApp.swift */; };
-		4963F60E2ECC411B000AD121 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4963F60D2ECC411B000AD121 /* ContentView.swift */; };
 		4963F6102ECC4122000AD121 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4963F60F2ECC4122000AD121 /* Assets.xcassets */; };
 		4963F6132ECC4122000AD121 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4963F6122ECC4122000AD121 /* Preview Assets.xcassets */; };
 		4963F6152ECC4122000AD121 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4963F6142ECC4122000AD121 /* Persistence.swift */; };
 		4963F6182ECC4122000AD121 /* spy.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 4963F6162ECC4122000AD121 /* spy.xcdatamodeld */; };
+		4963F6202ECC416D000AD121 /* Player.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4963F61F2ECC416D000AD121 /* Player.swift */; };
+		4963F6232ECC41DA000AD121 /* SpyGame.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4963F6222ECC41DA000AD121 /* SpyGame.swift */; };
+		4963F6252ECC4206000AD121 /* StartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4963F6242ECC4206000AD121 /* StartView.swift */; };
+		4963F6272ECC4216000AD121 /* PlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4963F6262ECC4216000AD121 /* PlayerView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		4963F6082ECC411B000AD121 /* spy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = spy.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4963F60B2ECC411B000AD121 /* spyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = spyApp.swift; sourceTree = "<group>"; };
-		4963F60D2ECC411B000AD121 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		4963F60F2ECC4122000AD121 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		4963F6122ECC4122000AD121 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		4963F6142ECC4122000AD121 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
 		4963F6172ECC4122000AD121 /* spy.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = spy.xcdatamodel; sourceTree = "<group>"; };
+		4963F61F2ECC416D000AD121 /* Player.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Player.swift; sourceTree = "<group>"; };
+		4963F6222ECC41DA000AD121 /* SpyGame.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpyGame.swift; sourceTree = "<group>"; };
+		4963F6242ECC4206000AD121 /* StartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartView.swift; sourceTree = "<group>"; };
+		4963F6262ECC4216000AD121 /* PlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,8 +61,9 @@
 		4963F60A2ECC411B000AD121 /* spy */ = {
 			isa = PBXGroup;
 			children = (
+				4963F6212ECC41B1000AD121 /* ui */,
+				4963F61E2ECC4158000AD121 /* data */,
 				4963F60B2ECC411B000AD121 /* spyApp.swift */,
-				4963F60D2ECC411B000AD121 /* ContentView.swift */,
 				4963F60F2ECC4122000AD121 /* Assets.xcassets */,
 				4963F6142ECC4122000AD121 /* Persistence.swift */,
 				4963F6162ECC4122000AD121 /* spy.xcdatamodeld */,
@@ -71,6 +78,24 @@
 				4963F6122ECC4122000AD121 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		4963F61E2ECC4158000AD121 /* data */ = {
+			isa = PBXGroup;
+			children = (
+				4963F61F2ECC416D000AD121 /* Player.swift */,
+				4963F6222ECC41DA000AD121 /* SpyGame.swift */,
+			);
+			path = data;
+			sourceTree = "<group>";
+		};
+		4963F6212ECC41B1000AD121 /* ui */ = {
+			isa = PBXGroup;
+			children = (
+				4963F6242ECC4206000AD121 /* StartView.swift */,
+				4963F6262ECC4216000AD121 /* PlayerView.swift */,
+			);
+			path = ui;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -145,8 +170,11 @@
 			files = (
 				4963F6182ECC4122000AD121 /* spy.xcdatamodeld in Sources */,
 				4963F6152ECC4122000AD121 /* Persistence.swift in Sources */,
-				4963F60E2ECC411B000AD121 /* ContentView.swift in Sources */,
+				4963F6232ECC41DA000AD121 /* SpyGame.swift in Sources */,
+				4963F6272ECC4216000AD121 /* PlayerView.swift in Sources */,
+				4963F6202ECC416D000AD121 /* Player.swift in Sources */,
 				4963F60C2ECC411B000AD121 /* spyApp.swift in Sources */,
+				4963F6252ECC4206000AD121 /* StartView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
